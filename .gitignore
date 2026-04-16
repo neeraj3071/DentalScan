@@ -1,0 +1,12 @@
+.DS_Store
+node_modules/
+.next/
+*.log
+.env
+.env.local
+.env.*.local
+
+# Starter kit artifacts
+starter-kit/node_modules/
+starter-kit/.next/
+starter-kit/prisma/dev.db
